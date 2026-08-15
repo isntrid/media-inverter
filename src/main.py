@@ -68,7 +68,6 @@ def gif_invert(file_name):
     with Image.open(file_name) as gif:
         try:
             while True:
-                gif.seek(gif.tell() + 1)
                 frame = gif.convert("RGB")
                 invert(frame)
                 frames.append(frame)
